@@ -1,0 +1,39 @@
+# 환경 변수 파일 (민감 정보)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 파이썬 가상환경 및 캐시
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env/
+
+# IDE 설정 파일
+.vscode/
+.idea/
+
+# 주피터
+.ipynb_checkpoints/
+
+# 실습 중 생성되는 데이터 (벡터DB, 체크포인터 DB)
+chroma_db/
+chroma_langchain_db/
+chroma_ollama_db/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# LangGraph Studio (langgraph dev) 로컬 캐시
+.langgraph_api/
+
+# 로그 및 OS 관련
+*.log
+.DS_Store
+Thumbs.db
